@@ -1,0 +1,117 @@
+/* CSS/styles_admin.css */
+:root {
+    /* SUN MOBILE PALETTE */
+    --primary-color: #ff6600;       /* Cam chủ đạo */
+    --primary-hover: #e65c00;       /* Cam đậm */
+    --secondary-color: #2c3e50;     /* Xanh đen menu */
+    --accent-color: #ffcc00;        /* Vàng */
+    --danger-color: #dc3545;
+    --success-color: #28a745;
+    --bg-light: #f4f6f9;
+    --white: #ffffff;
+    --text-dark: #333;
+    --border-radius: 8px;
+    --shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    margin: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(to right, #ff6600, #ff8c00);
+    padding: 0 30px;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(255, 102, 0, 0.2);
+}
+
+.menu { display: flex; gap: 10px; }
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+    font-size: 14px;
+}
+.menu a:hover, .menu a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.logout-btn {
+    background: rgba(0,0,0,0.2);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.logout-btn:hover { background: #c0392b; }
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    background: var(--white);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+h2 {
+    color: var(--secondary-color);
+    border-left: 5px solid var(--primary-color);
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+.btn-add-new {
+    display: inline-block;
+    background: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(255, 102, 0, 0.3);
+    transition: 0.3s;
+    margin-bottom: 20px;
+    border: none; cursor: pointer;
+}
+.btn-add-new:hover { transform: translateY(-2px); background: var(--primary-hover); }
+
+.btn { padding: 6px 12px; border-radius: 6px; text-decoration: none; color: white; font-size: 13px; font-weight: bold; display: inline-block; margin-right: 5px; }
+.btn-info { background: #17a2b8; }
+.btn-danger { background: var(--danger-color); cursor: pointer; }
+
+/* TABLE */
+table { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 10px; }
+th { background-color: #ffe0b2; color: #d35400; padding: 15px; text-align: left; font-weight: 700; text-transform: uppercase; font-size: 13px; border-bottom: 2px solid #ffcc80; }
+td { padding: 15px; border-bottom: 1px solid #eee; vertical-align: middle; font-size: 14px; }
+tr:hover td { background-color: #fff8e1; }
+tr:last-child td { border-bottom: none; }
+
+/* FORM STYLES TRONG ADMIN */
+input[type="text"], input[type="password"], input[type="number"], select, textarea {
+    width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px; margin-bottom: 15px; font-size: 14px;
+}
+input:focus { border-color: var(--primary-color); outline: none; box-shadow: 0 0 0 3px rgba(255, 102, 0, 0.1); }
+
+/* TRẠNG THÁI ĐƠN HÀNG */
+.badge { padding: 5px 10px; border-radius: 12px; color: white; font-size: 12px; font-weight: bold; }
+.badge-wait { background: #f1c40f; color: #333; }
+.badge-ship { background: #3498db; }
+.badge-done { background: #2ecc71; }
+.badge-cancel { background: #e74c3c; }

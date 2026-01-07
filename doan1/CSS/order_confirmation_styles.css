@@ -1,0 +1,13 @@
+/* CSS được tách ra từ xu_ly_don_hang.php */
+body { font-family: Arial, sans-serif; background: #f2f2f2; padding: 20px; }
+.container { max-width: 800px; margin: auto; background: #fff; padding: 20px; border: 1px solid #ccc; border-radius: 6px; }
+h1 { text-align: center; margin-bottom: 20px; color: #28a745; }
+h2 { border-bottom: 1px solid #eee; padding-bottom: 10px; }
+.info-box { margin-bottom: 20px; }
+.info-box p { margin: 5px 0; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 15px; }
+table th, table td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+table th { background: #eee; }
+.total { text-align: right; font-weight: bold; margin-top: 10px; font-size: 1.2em; }
+.home-btn { display: inline-block; margin-top: 20px; padding: 10px 20px; background: #0288d1; color: white; text-decoration: none; border-radius: 6px; font-weight: bold; text-align: center; }
+.home-btn:hover { background: #01579b; }

@@ -1,0 +1,50 @@
+/* CSS được tách ra từ san_pham.php */
+.search-container {
+    /* CÁC QUY TẮC MỚI ĐỂ GHI ĐÈ LỖI BỐ CỤC:
+      Các thẻ !important này sẽ buộc thanh tìm kiếm 
+      hủy bỏ các cài đặt 'float' hoặc 'position' bị lỗi 
+      từ tệp CSS khác và căn giữa trở lại.
+    */
+    float: none !important;
+    position: static !important;
+    width: 100% !important;
+    max-width: 600px !important; /* Giới hạn chiều rộng */
+    margin: 20px auto !important; /* Căn giữa */
+    
+    /* Quy tắc cũ của bạn (vẫn giữ): */
+    text-align: center;
+}
+
+.search-container form {
+    display: flex;
+    justify-content: center;
+    max-width: 600px;
+    margin: auto;
+}
+.search-container input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px 0 0 8px; /* Bo tròn góc trái */
+}
+.search-container button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: var(--primary-color, #0288d1); /* Dùng màu xanh dương chủ đạo */
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 0 8px 8px 0; /* Bo tròn góc phải */
+    transition: background-color 0.3s ease;
+}
+.search-container button:hover {
+    background: var(--primary-hover, #01579b);
+}
+.no-results {
+    text-align: center;
+    font-size: 18px;
+    color: #777;
+    width: 100%;
+    margin-top: 30px;
+}
